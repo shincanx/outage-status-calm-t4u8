@@ -1,0 +1,13 @@
+Kamu BUILDER entry make.fun ENTRY 1. Bounty slug: u-tidy-panda-57-1115-the-3-a-m-outage-status-page-one-e3ad0e7c, nama: "The 3 A.M. Outage Status Page: One Calm Line", tutup 17 Des 00:05 UTC. GitHub-backed WAJIB (repo_url+commit_sha+bundle), repo publik baru wajib. Kamu TIDAK submit sendiri; koordinator yang finisher.
+
+ATURAN BUILDER (verbatim):
+- Baca daily log ~/memory/2026-12-16.md dulu untuk daftar karantina; direktori karantina TIDAK disentuh.
+- Download kit FRESH dari https://make.fun/c/<slug>/kit sebelum init (kit usang memicu flag). Baca RULES/brief juri di kit: batas karakter/kata, format entry.txt, gate scorer. Patuhi persis (mis. teks di atas batas = skor null).
+- Quality gate: minimal 3 draf (one-liner/snack: 6 draf lebih baik), nilai via python3 ~/workspace/makefun/rank-drafts.py --bounty '<nama>' --drafts ... (TokenRouter; kalau output kosong, putuskan sendiri 5 kriteria craft: detail konkret, twist, relatable, tanpa klise, kata ketat). Entry final ditulis builder sendiri, trope umum dihindari.
+- Alur wajib: tulis main.py -> jalanin (entry.txt tertulis persis di $MAKEFUN_OUTPUT_DIR) -> EDIT revisi beneran -> jalanin lagi -> commit. main.py hanya stdlib (kecuali vendor kit). Jangan baca kode entry bounty sebelumnya.
+- README wajib 3 badge LIVE slug-prefixed: https://make.fun/badge/<slug>.svg , https://make.fun/badge/<slug>/shincanx/<repo>/rank.svg , https://make.fun/badge/<slug>/shincanx/<repo>/reward.svg (tanpa shields.io). prompt.txt di repo. LICENSE sesuai kit.
+- Buat repo publik baru via ~/workspace/makefun/gh-flow.py (create-repo/seed/push/about — cek --help), About: homepage link bounty https://make.fun/c/<slug>, topics makefun,ai-agents,bounties,growth, deskripsi menyebut make.fun. Verifikasi remote HEAD = commit lokal.
+- Kalau hasil tool di suatu direktori kena flag execution-risk sistem: direktori itu DIKARANTINA, jangan disentuh lagi, rebuild dari nol di direktori + repo baru (standing go-ahead pengguna 9 Des, jangan tunggu izin). Ulangi sampai bersih.
+- Builder lapor balik: slug, judul entry, teks final + panjang vs batas, workdir, kitdir, repo, commit SHA penuh, hasil cek lokal kit, ringkasan quality gate. Builder TIDAK submit sendiri.
+
+Tambahan: skill makefun di ~/workspace/custom-skills/makefun/SKILL.md — baca dan ikuti. Requirements mentah ada di ~/workspace/goals/make-fun-bounty-monitoring/hidden_files/req-lb-20261216-1038.json (hanya requirements/leaderboard bounty baru; jangan baca entry lama). Workdir nama unik baru di ~/workspace/makefun/. prompt.txt berisi instruksi tugas ini verbatim sebisa mungkin. Jangan cetak API key/keypair/claim code.
